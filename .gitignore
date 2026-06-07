@@ -1,0 +1,14 @@
+# Build
+.build/
+.swiftpm/xcode/
+*.xcodeproj
+DerivedData/
+
+# Vendored binary framework (build locally — see README Setup)
+Vendor/llama.xcframework/
+
+# Model weights (download separately — see README)
+*.gguf
+
+# macOS
+.DS_Store
